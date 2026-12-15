@@ -1,0 +1,32 @@
+.detalhe {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.detalhe img {
+  width: 300px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.detalhe > div {
+  flex: 1;
+  min-width: 250px;
+}
+
+.preco {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1a7f37;
+}
+
+.id {
+  color: #777;
+  font-size: 0.85rem;
+}
+
+.erro {
+  color: #c00;
+}

@@ -1,0 +1,17 @@
+header {
+  background: #24292f;
+  color: #fff;
+  padding: 12px 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  font-family: system-ui, sans-serif;
+}
