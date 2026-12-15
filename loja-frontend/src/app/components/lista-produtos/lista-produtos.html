@@ -1,5 +1,9 @@
 <h2>Produtos</h2>
 
+@if (produtos().length === 0 && !erro()) {
+  <p>Carregando produtos...</p>
+}
+
 @if (erro()) {
   <p class="erro">{{ erro() }}</p>
 }
