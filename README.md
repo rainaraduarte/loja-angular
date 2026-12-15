@@ -1,6 +1,8 @@
 # Loja Angular
 
-Back-end em Node/Express e front-end em Angular que lista produtos e mostra os detalhes de cada um.
+Aplicação loja em Angular que consulta a aplicação loja no back-end (Node/Express).
+
+Consulta a lista de todos os produtos e exibe na tela. Ao clicar em um produto, mostra os detalhes dele. Os componentes são inseridos na aplicação por meio de rotas.
 
 ## Back-end (`loja-backend-i4m26`)
 
@@ -28,3 +30,4 @@ Abra http://localhost:4200
 - `src/app/services/produto.ts`: serviço que conversa com o back-end
 - `src/app/components/lista-produtos`: lista todos os produtos
 - `src/app/components/detalhe-produto`: mostra os detalhes do produto clicado
+- `src/app/app.routes.ts`: rotas `/produtos` (lista) e `/produtos/:id` (detalhe)
